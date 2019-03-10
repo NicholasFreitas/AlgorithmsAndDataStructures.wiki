@@ -1,8 +1,8 @@
 Welcome to the AlgorithmsAndDataStructures wiki!
 
-This repository represents the code I used to learned about data structures and algorithms.
+This repository represents the code I used to learn about data structures and algorithms.
 
-There are three books I'm slowly working my way through:
+There are four books I'm slowly working my way through:
 
 - SAMS Data Structures and Algorithms in 24 hours
 By Rebert Lafore
