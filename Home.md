@@ -15,7 +15,7 @@ By Narasimha Karumanchi (this is my intermediate book)
 By Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Steign
 (this is my advanced book)
 
--Cracking the Coding Interview
+- Cracking the Coding Interview
 By Gayle Laakmann McDowell
 (another advanced book)
 
